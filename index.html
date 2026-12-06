@@ -1,12 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Browser</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Welcome to my website!</h1>
-  <p>I've created my own website using GitHub.</p>
+  <header>
+    <h2>My Browser</h2>
+    <form id="searchForm">
+      <input id="searchInput" type="text" placeholder="Search or enter a website..." required>
+      <button type="submit">Go</button>
+    </form>
+  </header>
+
+  <main>
+    <div id="message">Search for something or enter a website address.</div>
+    <iframe id="browserFrame" title="Website viewer"></iframe>
+  </main>
 
   <script src="script.js"></script>
 </body>
